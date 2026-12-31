@@ -78,5 +78,5 @@ Start with one grade level or class: upload one gradebook export, review the sur
 
 <p align="center">
   <sub>All outputs require staff review before use in student or administrative decisions.</sub><br>
-  <sub>© 2026 ScholarED</sub>
+  <sub>© 2027 ScholarED</sub>
 </p>
